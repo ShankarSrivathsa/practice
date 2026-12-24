@@ -1,0 +1,16 @@
+#ML
+scikit-learn
+
+#Data Processing
+numpy
+pandas
+
+#Visualization
+matplotlib
+seaborn
+
+#Development
+jupyter
+
+#Apache DataFusion
+datafusion
